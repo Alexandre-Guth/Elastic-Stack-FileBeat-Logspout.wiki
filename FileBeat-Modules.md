@@ -35,5 +35,4 @@ https://github.com/Alexandre-Guth/Elastic-Stack-FileBeat-Logspout/tree/master/Fi
 
 Source:
 <br>
-<br>
 https://www.elastic.co/guide/en/beats/filebeat/current/configuration-filebeat-options.html
