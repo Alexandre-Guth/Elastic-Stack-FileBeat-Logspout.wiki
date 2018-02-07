@@ -36,9 +36,9 @@ For instance:
 
 <p align=justify><b>Kibana</b> is the end-user graphic interface. You can search the indexes, save your searches, display the results with graphs, visualizations, dashboards. The limits are your imagination.
 <br> 
-Elastic provides a good amount of webinar to get started and the elastic crew is very supportive.
+Elastic provides a good amount of webinars to get started and the elastic crew is very supportive.
 <br>
-Here are few webinar you can register to get started with Kibana visualizations:</p>
+Here are few webinars you can register to get started with Kibana visualizations:</p>
 
 https://www.elastic.co/webinars/kibana-made-simple
 
